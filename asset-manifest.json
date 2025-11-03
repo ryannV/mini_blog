@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ryannV/mini_blog/static/css/main.d1bc331d.css",
+    "main.js": "/ryannV/mini_blog/static/js/main.d5050ed3.js",
+    "static/js/453.b92514cc.chunk.js": "/ryannV/mini_blog/static/js/453.b92514cc.chunk.js",
+    "index.html": "/ryannV/mini_blog/index.html",
+    "main.d1bc331d.css.map": "/ryannV/mini_blog/static/css/main.d1bc331d.css.map",
+    "main.d5050ed3.js.map": "/ryannV/mini_blog/static/js/main.d5050ed3.js.map",
+    "453.b92514cc.chunk.js.map": "/ryannV/mini_blog/static/js/453.b92514cc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d1bc331d.css",
+    "static/js/main.d5050ed3.js"
+  ]
+}
